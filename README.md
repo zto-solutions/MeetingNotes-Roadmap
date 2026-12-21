@@ -47,6 +47,7 @@ melden bekannte Wünsche nicht doppelt.
 | `area` | nein | Bereich der App, z. B. „Aufnahme“ |
 | `version` | nein | Version, mit der es kam oder kommen soll |
 | `kind` | nein | `feature`, `improvement` oder `bug` |
+| `priority` | nein | `high` (Hohe Priorität) oder `low` (Niedrige Priorität); ohne Angabe normal. Die App sortiert offene Einträge danach (ab Version 0.14.1, ältere Versionen übergehen das Feld) |
 
 Einträge mit unbekanntem Status, ohne Nummer oder Titel sowie doppelte Nummern lässt die App weg.
 

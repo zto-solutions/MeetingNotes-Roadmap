@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T12:20:12Z",
+  "updated_at": "2026-12-21T09:40:00Z",
   "items": [
     {
       "id": "R-001",
@@ -78,99 +78,108 @@
       "id": "R-010",
       "title": "Volltextsuche über alle Besprechungen",
       "description": "Transkripte, Zusammenfassungen, Notizen und Aufgaben durchsuchen.",
-      "status": "planned",
+      "status": "done",
       "area": "Bibliothek",
-      "version": "0.9",
+      "version": "0.10.0",
       "kind": "feature"
     },
     {
       "id": "R-011",
       "title": "Verschlüsselung der Daten",
       "description": "Datenbank und Aufnahmen verschlüsselt auf dem Datenträger ablegen.",
-      "status": "planned",
+      "status": "done",
       "area": "Datenschutz",
-      "version": "0.9",
+      "version": "0.10.0",
       "kind": "feature"
     },
     {
       "id": "R-012",
       "title": "Untertitel und Datenexporte (SRT, VTT, JSON)",
       "description": "Transkripte als Untertitel-Datei oder strukturierte Daten ausgeben.",
-      "status": "planned",
+      "status": "done",
       "area": "Export",
-      "version": "0.9",
+      "version": "0.10.0",
       "kind": "feature"
     },
     {
       "id": "R-013",
       "title": "Analyse-Reiter",
       "description": "Redeanteile, Gesprächsverlauf und Themen einer Besprechung im Überblick.",
-      "status": "planned",
+      "status": "done",
       "area": "Auswertung",
-      "version": "0.9",
+      "version": "0.10.0",
       "kind": "feature"
     },
     {
       "id": "R-014",
       "title": "Barrierefreiheitsprüfung und Startpaket",
       "description": "Vollständige Prüfung nach WCAG 2.2 AA und ein Startpaket mit Modellen für die Verteilung.",
-      "status": "in_progress",
+      "status": "done",
       "area": "Allgemein",
-      "version": "0.9",
+      "version": "0.10.0",
       "kind": "improvement"
     },
     {
       "id": "R-015",
       "title": "Verarbeitung über Nacht",
       "description": "Lange Aufnahmen und mehrere Dateien gesammelt verarbeiten, wenn der Rechner nicht gebraucht wird.",
-      "status": "considering",
+      "status": "done",
       "area": "Verarbeitung",
-      "kind": "feature"
+      "kind": "feature",
+      "version": "0.10.0"
     },
     {
       "id": "R-016",
       "title": "Schnellere Erkennung mit NVIDIA-Grafikkarten (CUDA)",
-      "status": "considering",
+      "status": "planned",
       "area": "Leistung",
-      "kind": "improvement"
+      "kind": "improvement",
+      "description": "Geplant für Januar 2027. Bis dahin nutzen NVIDIA-Grafikkarten den Vulkan-Weg, der ebenfalls schneller ist als der Prozessor allein."
     },
     {
       "id": "R-020",
       "title": "Stimmprofile für bekannte Personen",
       "description": "Wiederkehrende Personen automatisch erkennen, nur mit Einwilligung.",
-      "status": "considering",
+      "status": "done",
       "area": "Sprechererkennung",
-      "kind": "feature"
+      "kind": "feature",
+      "version": "0.12.0"
     },
     {
       "id": "R-021",
       "title": "„Frag die Besprechung“",
       "description": "Fragen an eine Besprechung stellen und Antworten mit Belegstellen erhalten.",
-      "status": "considering",
+      "status": "done",
       "area": "Zusammenfassung",
-      "kind": "feature"
+      "kind": "feature",
+      "version": "0.11.0"
     },
     {
       "id": "R-022",
       "title": "Besprechungsserien",
       "description": "Wiederkehrende Termine verbinden, offene Aufgaben in die nächste Sitzung übernehmen.",
-      "status": "considering",
+      "status": "done",
       "area": "Bibliothek",
-      "kind": "feature"
+      "kind": "feature",
+      "version": "0.13.0"
     },
     {
       "id": "R-023",
       "title": "Aufgaben an Microsoft To Do oder Planner übergeben",
       "status": "considering",
       "area": "Aufgaben",
-      "kind": "feature"
+      "kind": "feature",
+      "priority": "low",
+      "description": "Niedrige Priorität: Wir warten erst ab, ob sich Nutzerinnen und Nutzer diese Anbindung wünschen. Schreiben Sie uns gern über „Rückmeldung“, wenn Sie sie brauchen."
     },
     {
       "id": "R-024",
       "title": "Version für macOS",
       "status": "considering",
       "area": "Allgemein",
-      "kind": "feature"
+      "kind": "feature",
+      "priority": "low",
+      "description": "Niedrige Priorität: Zunächst wird die Windows-Version weiterentwickelt."
     },
     {
       "id": "R-025",
@@ -180,6 +189,23 @@
       "area": "Aufnahme",
       "version": "0.9",
       "kind": "feature"
+    },
+    {
+      "id": "R-026",
+      "title": "Import von Opus-Dateien",
+      "description": "Sprachnachrichten (.opus, .ogg) und Aufnahmen aus dem Browser oder aus Web-Meetings (.webm) importieren.",
+      "status": "done",
+      "area": "Import",
+      "version": "0.14.0",
+      "kind": "feature"
+    },
+    {
+      "id": "R-027",
+      "title": "Genauere Sprechererkennung (pyannote community-1)",
+      "description": "Ein optionales Modell, das Sprecherinnen und Sprecher noch zuverlässiger auseinanderhält.",
+      "status": "considering",
+      "area": "Sprechererkennung",
+      "kind": "improvement"
     }
   ]
 }
