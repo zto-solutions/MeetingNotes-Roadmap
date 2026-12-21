@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T09:40:00Z",
+  "updated_at": "2026-12-21T13:54:00Z",
   "items": [
     {
       "id": "R-001",
@@ -184,10 +184,10 @@
     {
       "id": "R-025",
       "title": "Aufnahme-Funktion für Online-Meetings",
-      "description": "Eine Möglichkeit, Online-Meetings wie z. B. in BigBlueButton, MS Teams, Zoom etc. wäre toll.",
-      "status": "planned",
+      "description": "Online-Meetings in BigBlueButton, MS Teams, Zoom und anderen Programmen aufnehmen: Über „Ton des Computers mit aufnehmen“ werden alle Teilnehmenden aufgenommen, unabhängig vom Programm; die eigene Stimme kommt getrennt über das Mikrofon.",
+      "status": "done",
       "area": "Aufnahme",
-      "version": "0.9",
+      "version": "0.8.0",
       "kind": "feature"
     },
     {
