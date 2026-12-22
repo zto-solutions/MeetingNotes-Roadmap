@@ -1,7 +1,7 @@
-# Mitschrift – Roadmap
+# Notierwerk – Roadmap
 
-Diese Datei zeigt, woran an **Mitschrift** gearbeitet wird, was geplant ist und was schon umgesetzt
-wurde. Mitschrift ist eine portable Windows-App zum Aufnehmen, Transkribieren und Auswerten von
+Diese Datei zeigt, woran an **Notierwerk** gearbeitet wird, was geplant ist und was schon umgesetzt
+wurde. Notierwerk ist eine portable Windows-App zum Aufnehmen, Transkribieren und Auswerten von
 Besprechungen, vollständig lokal.
 
 Die App zeigt die Roadmap unter **Rückmeldung › Roadmap**. So sehen Nutzende, was kommt, und
@@ -9,7 +9,7 @@ melden bekannte Wünsche nicht doppelt.
 
 ## Wie die App die Roadmap lädt
 
-- Jede Version von Mitschrift bringt den Stand ihrer Erstellung mit.
+- Jede Version von Notierwerk bringt den Stand ihrer Erstellung mit.
 - Ist das Internet erlaubt, lädt die App beim Öffnen der Seite höchstens alle sechs Stunden die
   Datei [`roadmap.json`](roadmap.json) aus diesem Repository. Dabei sendet sie keine Daten.
 - Im Offline-Modus oder mit `"roadmap_abgleich": false` in der IT-Richtlinie (`policy.json`)
